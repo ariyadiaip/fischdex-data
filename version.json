@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "data_version": 202612014,
-  "generated_at": "2026-12-01T08:28:48Z",
+  "data_version": 202612015,
+  "generated_at": "2026-12-01T09:04:54Z",
   "data_file": "data.json.gz",
-  "data_sha256": "3990cdf1142e4fb141c4d21c23980fc9554275fccb59cc6e3ed3947770f86144",
-  "data_bytes": 519317,
+  "data_sha256": "a33cbf153ececf96cd30faa2836de8113449269fee2af864831082843865e50c",
+  "data_bytes": 519671,
   "counts": {
     "fish": 1761,
     "bestiary_fish": 1122,
