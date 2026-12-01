@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "data_version": 202612013,
+  "generated_at": "2026-12-01T08:22:51Z",
+  "data_file": "data.json.gz",
+  "data_sha256": "6a5e120d8550ba63feb6780a319accf8750bbd632c6d2bf4598d72b77f367509",
+  "data_bytes": 513938,
+  "counts": {
+    "fish": 1761,
+    "bestiary_fish": 1122,
+    "rods": 278,
+    "npcs_with_quests": 395
+  },
+  "app": {
+    "latest_version": "1.0.0",
+    "apk_url": "https://github.com/ariyadiaip/fischdex-data/releases/latest",
+    "min_format": 1
+  }
+}
