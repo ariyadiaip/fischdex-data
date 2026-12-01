@@ -1,6 +1,6 @@
-# Fischdex data report — 202612013
+# Fischdex data report — 202612014
 
-Generated 2026-12-01 08:22 UTC · 66 wiki requests · 67 s
+Generated 2026-12-01 08:28 UTC · 66 wiki requests · 67 s
 
 ## Counts
 
@@ -55,8 +55,7 @@ No item added or removed.
 - Turkey Tim: reward for unknown part 2
 - 12 reward titles added that the Titles page doesn't list yet: -Red Testament-, Life of the Party, 🌴Shoreline Scavenger, The Deep Hero, Archive Keeper, Master Biochemist, plushy, Deep Hunter, *, Trench Cartographer, Deep Engineer, 🧛🏻‍♂️
 - 130 task lines use free text (shown as text, no task type), e.g. ...dekcohs steg gniklrE eht dnA · <daily challenge quest> · <weekly challenge quest> · ??? · A million moments meant remembered rest in deep dark sound... · Accept any task from Master Hiroto · Activate each Astral Anomaly once · Activate the 12 Star Signs
-- 140 names not linked to a wiki item, e.g. enchant:Restricted, fish:Dullahan's Heirloom, item:*, item:Abyssal Crystal, item:Abyssal Gauntlets, item:Abyssal Glow, item:Ancient Relic, item:Ancient Thread, item:Angler Lure, item:Astraeus Bobber, item:Aurora Light, item:Awakening Serum, item:Bat Wings, item:Berry, item:Bio-Lumen, item:Blessed Gleam, item:Boglin Skull, item:Boglin Twig, item:Boglin Wraps, item:Candy, item:Challenger's Gauntlets, item:Chromatic Crown, item:Classic Pumpkin, item:Clover Glider, item:Clover Halo
-- Enchant list not built yet (Enchanting page not mapped).
+- 138 names not linked to a wiki item, e.g. fish:Dullahan's Heirloom, item:*, item:Abyssal Crystal, item:Abyssal Gauntlets, item:Abyssal Glow, item:Ancient Relic, item:Ancient Thread, item:Angler Lure, item:Astraeus Bobber, item:Aurora Light, item:Awakening Serum, item:Bat Wings, item:Berry, item:Bio-Lumen, item:Blessed Gleam, item:Boglin Skull, item:Boglin Twig, item:Boglin Wraps, item:Candy, item:Challenger's Gauntlets, item:Chromatic Crown, item:Classic Pumpkin, item:Clover Glider, item:Clover Halo, item:Clownfish Cat Toy
 
 ---
 Data from [Fischipedia](https://fischipedia.org), CC BY-NC-SA 4.0. Unofficial fan project, not affiliated with Fisch or Roblox.
