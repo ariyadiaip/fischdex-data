@@ -1,0 +1,12 @@
+The data files in this repository (version.json, data.json.gz, report.md) are
+derived from Fischipedia (https://fischipedia.org) and are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0).
+
+Full licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Attribution: Fischipedia contributors, https://fischipedia.org
+Changes: data reorganised into a JSON pack for the Fischdex app.
+
+Fisch and all in-game names and images belong to their respective owners.
+This project is unofficial and not affiliated with Fisch or Roblox.
