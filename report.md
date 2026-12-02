@@ -1,8 +1,8 @@
-# Fischdex data report — 202612026
+# Fischdex data report — 202612027
 
-Generated 2026-12-02 07:57 UTC · 112 wiki requests · 121 s
+Generated 2026-12-02 09:23 UTC · 124 wiki requests · 128 s
 
-Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:56 WIB · 06:56 UTC (rev 196425)
+Fisch v2.12.1 · wiki snapshot 2 Dec 2026 16:02 WIB · 09:02 UTC (rev 196430)
 
 ## Counts
 
@@ -17,7 +17,7 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:56 WIB · 06:56 UTC (rev 196425)
 | npcs | 406 |
 | locations | 78 |
 | totems | 33 |
-| items | 417 |
+| items | 958 |
 | other_npcs | 304 |
 | weathers | 28 |
 | harpoons | 14 |
@@ -34,9 +34,11 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:56 WIB · 06:56 UTC (rev 196425)
 
 ## Changes since last pack
 
-- **titles** · edited 343: $$$, -Red Testament-, 10Mil, 1B, 2M, 5B, >:3, _–over:flow–_, Abyssal Fischer, Abyssal Scavenger, Abysswalker, Adept Angler, Albino Vendor, Ancient Ocean King, Ancient's Chosen One …
-- **locations** · edited 7: Atlantis, Events, Mariana's Veil, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
-- **skins** · added 2: Golden Blade Of Glorp, XMAS Chrysalis
+- **rods** · edited 29: Abyssal Specter Rod, Astraeus Serenade, Aurora Rod, Blade Of Glorp, Castbound, Celestial Rod, Dreambreaker, Duskwire, Ethereal Prism Rod, Fabulous Rod, Halibut Harpoon, Lemonade Serenade, Lullaby, Masterline Rod, MiguRod …
+- **mutations** · edited 2: Nico's Nyantics, Sunken
+- **quest NPCs** · edited 22: Artisan Nix, Awakened Witch, Brindle Oakshade, Captain Ahab, Captain Clover, Crazy Cat Lady, Curator Lyra, Ebisu Idol, Echo, Fisch-Slinging Caster, Holladay, Ken Carson, Leprechaun Lenny, Lost Soul, Makh …
+- **locations** · edited 6: Atlantis, Events, Lost Jungle, Northern Expedition, The Deep, Wrath of Olympus
+- **items** · added 541: 8Bit Love Halo, Abyssal Crystal, Abyssal Glow, Abyssal Heart, Abyssal Skull, Abyssal Trident, Acorn, Aeturnus Loop, Amber, Ancient Book, Ancient Relic, Ancient Relic Bobber, Angel's Wings, Angler Lantern, Angler Lure … · edited 11: Astral Activator, Battery, Deep Lens, Experimental Lens, Fillionaire, Melody Bridge Neck, Moonlit Lens, Pitchshift Reel, Reinforced Battery, Seasonal Lens, Stellar Lens
 
 ## Warnings
 
@@ -48,7 +50,7 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:56 WIB · 06:56 UTC (rev 196425)
 - 13 reward titles added that the Titles page doesn't list yet: -Red Testament-, Life of the Party, 🌴Shoreline Scavenger, The Deep Hero, Archive Keeper, Master Biochemist, plushy, Deep Hunter, Thankful, Feastmaster, Gravy Train, Trench Cartographer, Deep Engineer
 - 95 riddle tasks got their answer from the wiki's solution tables
 - 140 task lines use free text (shown as text, no task type), e.g. ...dekcohs steg gniklrE eht dnA · <daily challenge quest> · <weekly challenge quest> · ??? · A million moments meant remembered rest in deep dark sound... · Accept any task from Master Hiroto · Activate each Astral Anomaly once · Activate the 12 Star Signs
-- 85 names not linked to a wiki item (shown as text), e.g. item:Abyssal Crystal, item:Abyssal Glow, item:Ancient Relic, item:Angler Lure, item:Astraeus Bobber, item:Aurora Light, item:Barnacled Hook, item:Bat Wings, item:Berry, item:Bio-Lumen, item:Blessed Gleam, item:Candy, item:Chromatic Crown, item:Clover Halo, item:Clownfish Cat Toy, item:Cobalt Rupturer, item:Crystal Prism, item:Dark Art Skull, item:Dreaming Puffers, item:Dusk Bobber, item:Ethereal Bobber, item:Event Horizon, item:Exalted Bobber, item:Fabulous Bobber, item:Floppy Bobber
+- 24 names not linked to a wiki item (shown as text), e.g. item:Candy, item:Cobalt Rupturer, item:Gale Spirit, item:Megalodon Tooth, item:Military Flashlight, item:Resurrection, item:Stage Monitor, item:Witch's Ingredient, mutation:Giant, mutation:Shiny, Sparkling, page:Bells, page:Bobber, page:Companion Skin, page:Companion Skins, page:Crazy Styles Cap and Shades, page:Halo, skin:Lucky Cloverblade, skin:Oracle Blaster, skin:Refined Scrap-Cannon, skin:Rubber Ducky Floatie, skin:Shamrock Rainbow, skin:Sleepy, skin:Tryhard Chroma, skin:Turkey-Leg Line
 
 ---
 Data from [Fischipedia](https://fischipedia.org), CC BY-NC-SA 4.0. Unofficial fan project, not affiliated with Fisch or Roblox.
