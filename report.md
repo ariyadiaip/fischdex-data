@@ -1,8 +1,8 @@
-# Fischdex data report — 202612025
+# Fischdex data report — 202612026
 
-Generated 2026-12-02 06:10 UTC · 112 wiki requests · 118 s
+Generated 2026-12-02 07:57 UTC · 112 wiki requests · 121 s
 
-Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:04 WIB · 06:04 UTC (rev 196410)
+Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:56 WIB · 06:56 UTC (rev 196425)
 
 ## Counts
 
@@ -24,7 +24,7 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:04 WIB · 06:04 UTC (rev 196410)
 | spears | 13 |
 | boats | 344 |
 | accessories | 54 |
-| skins | 614 |
+| skins | 616 |
 | companions | 26 |
 | npcs_with_quests | 396 |
 | quest_parts | 845 |
@@ -34,10 +34,9 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:04 WIB · 06:04 UTC (rev 196410)
 
 ## Changes since last pack
 
-- **locations** · edited 7: Atlantis, Events, Lost Jungle, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
-- **weathers** · edited 28: Abyssal Alignment, Alpha Anomaly, Aurora Borealis, Celestial Congregation, Clear, Day/Night of the Luminous, Eclipse, Evershifting Eclipse, Foggy, Frost Moon, Jack-o-Moon, Lunar Eclipse, Meteoric Outburst, Moonlit Mirage, Mutation Surge …
-- **skins** · added 4: ABYSSAL GODSEEKER, DEEPWATER WARDEN, DREAD ASCENDANT, TIDAL OMEN
-- **companions** · edited 1: Witch Kitty
+- **titles** · edited 343: $$$, -Red Testament-, 10Mil, 1B, 2M, 5B, >:3, _–over:flow–_, Abyssal Fischer, Abyssal Scavenger, Abysswalker, Adept Angler, Albino Vendor, Ancient Ocean King, Ancient's Chosen One …
+- **locations** · edited 7: Atlantis, Events, Mariana's Veil, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
+- **skins** · added 2: Golden Blade Of Glorp, XMAS Chrysalis
 
 ## Warnings
 
