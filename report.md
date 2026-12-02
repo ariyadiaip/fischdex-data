@@ -1,6 +1,6 @@
-# Fischdex data report — 202612021
+# Fischdex data report — 202612022
 
-Generated 2026-12-02 02:29 UTC · 101 wiki requests · 120 s
+Generated 2026-12-02 02:31 UTC · 101 wiki requests · 114 s
 
 Fisch v2.12.1 · wiki snapshot 2 Dec 2026 09:22 WIB · 02:22 UTC (rev 196362)
 
@@ -31,16 +31,7 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 09:22 WIB · 02:22 UTC (rev 196362)
 
 ## Changes since last pack
 
-- **fish** · edited 1761: 2nd Birthday Balloon, 8-Bit Mr. Tentacles, Abadhah Chromis, Abaia, Abyss Dart, Abyss Flicker, Abyss Snapper, Abyssacuda, Abyssal Bearded Seadevil, Abyssal Devourer, Abyssal Goliath, Abyssal Grenadier, Abyssal King, Abyssal Maw, Abyssal Skate …
-- **rods** · edited 4: Aurora Rod, Crew Rod, Summit Rod, Zeus Rod
-- **mutations** · added 4: Gifted, Holly, Northstar, Nutty · edited 386: 67, Abaia's Spite, Abyssal, Acidic, Aether, Albino, Alien, Alpha, Amber, Amped, Anomalous, Apollo's Infliction, Ascended, Ashen Fortune, Astraeus …
-- **baits** · edited 4: Hourglass Bait, Mini Pinecones, Pumpkin Pie Bits, Stuffing Pieces
-- **titles** · edited 2: Chosen By Zeus, Made in Heaven
-- **events** · edited 1: Animal Hunt
-- **quest NPCs** · edited 389: Aero, Aeronaut Vance, Alexandria, Alice Sands, Amanojaku Idol, Amora, Anna, Apprentice Agatha, Apprentice Archaeologist, Artisan Nix, Ash, Astraeus, Awakened Witch, Axel, Bald Elf …
-- **locations** · edited 9: Animal Hunt, Atlantis, Events, Lost Jungle, Mariana's Veil, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
-- **totems** · added 33: Anniversary Totem, Aurora Totem, Avalanche Totem, Blizzard Totem, Bloom Totem, Blue Moon Totem, Brine Storm Totem, Clearcast Totem, Colossal Dragon Hunt Totem, Cursed Storm Totem, Dripstone Collapse Totem, Eclipse Totem, Frightful Pool Totem, Frost Moon Totem, Jack-o-Moon Totem …
-- **skins** · added 1: Shiny Mosswaddler · edited 1: Sabre of Elegance
+- **locations** · edited 7: Animal Hunt, Atlantis, Events, Mariana's Veil, Northern Expedition, The Deep, Wrath of Olympus
 
 ## Warnings
 
