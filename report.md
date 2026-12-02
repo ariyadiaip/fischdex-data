@@ -1,8 +1,8 @@
-# Fischdex data report — 202612024
+# Fischdex data report — 202612025
 
-Generated 2026-12-02 05:50 UTC · 112 wiki requests · 115 s
+Generated 2026-12-02 06:10 UTC · 112 wiki requests · 118 s
 
-Fisch v2.12.1 · wiki snapshot 2 Dec 2026 12:47 WIB · 05:47 UTC (rev 196400)
+Fisch v2.12.1 · wiki snapshot 2 Dec 2026 13:04 WIB · 06:04 UTC (rev 196410)
 
 ## Counts
 
@@ -24,7 +24,7 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 12:47 WIB · 05:47 UTC (rev 196400)
 | spears | 13 |
 | boats | 344 |
 | accessories | 54 |
-| skins | 610 |
+| skins | 614 |
 | companions | 26 |
 | npcs_with_quests | 396 |
 | quest_parts | 845 |
@@ -34,11 +34,10 @@ Fisch v2.12.1 · wiki snapshot 2 Dec 2026 12:47 WIB · 05:47 UTC (rev 196400)
 
 ## Changes since last pack
 
-- **fish** · edited 1: Oarfish
-- **rods** · edited 3: Halibut Harpoon, Lullaby, Noiseform
-- **titles** · removed 2: *, 🧛🏻‍♂️
-- **quest NPCs** · edited 396: Aero, Aeronaut Vance, Alexandria, Alice Sands, Amanojaku Idol, Amora, Anna, Apprentice Agatha, Apprentice Archaeologist, Artisan Nix, Ash, Ashe, Astraeus, Astronomer Vega, Awakened Witch …
-- **locations** · edited 6: Animal Hunt, Atlantis, Mariana's Veil, Northern Expedition, The Deep, Wrath of Olympus
+- **locations** · edited 7: Atlantis, Events, Lost Jungle, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
+- **weathers** · edited 28: Abyssal Alignment, Alpha Anomaly, Aurora Borealis, Celestial Congregation, Clear, Day/Night of the Luminous, Eclipse, Evershifting Eclipse, Foggy, Frost Moon, Jack-o-Moon, Lunar Eclipse, Meteoric Outburst, Moonlit Mirage, Mutation Surge …
+- **skins** · added 4: ABYSSAL GODSEEKER, DEEPWATER WARDEN, DREAD ASCENDANT, TIDAL OMEN
+- **companions** · edited 1: Witch Kitty
 
 ## Warnings
 
