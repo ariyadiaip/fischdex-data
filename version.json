@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "data_version": 202612031,
-  "generated_at": "2026-12-03T01:27:22Z",
+  "data_version": 202612032,
+  "generated_at": "2026-12-03T01:52:56Z",
   "data_file": "data.json.gz",
-  "data_sha256": "4a304d6c696b2dc7d67a614caec89c0c128e47b0d38663d8a5a2ca265691e344",
-  "data_bytes": 632065,
+  "data_sha256": "4eea89af4df4edefe1847d7621c5c25ab46962fb97e15e39d1d7355d0acb3f1b",
+  "data_bytes": 632074,
   "counts": {
     "fish": 1761,
     "bestiary_fish": 993,
@@ -12,7 +12,7 @@
     "npcs_with_quests": 396
   },
   "app": {
-    "latest_version": "1.0.0",
+    "latest_version": "1.0.1",
     "apk_url": "https://github.com/ariyadiaip/fischdex-data/releases/latest",
     "min_format": 1
   }

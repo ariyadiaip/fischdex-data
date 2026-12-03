@@ -1,8 +1,8 @@
-# Fischdex data report — 202612031
+# Fischdex data report — 202612032
 
-Generated 2026-12-03 01:27 UTC · 125 wiki requests · 159 s
+Generated 2026-12-03 01:52 UTC · 125 wiki requests · 129 s
 
-Fisch v2.12.1 · wiki snapshot 3 Dec 2026 08:26 WIB · 01:26 UTC (rev 196520)
+Fisch v2.12.1 · wiki snapshot 3 Dec 2026 08:47 WIB · 01:47 UTC (rev 196528)
 
 ## Counts
 
@@ -34,18 +34,7 @@ Fisch v2.12.1 · wiki snapshot 3 Dec 2026 08:26 WIB · 01:26 UTC (rev 196520)
 
 ## Changes since last pack
 
-- **rods** · edited 42: Acidgrinder, Anchor n' Chain, Apollo's Sunshot, Bellona's Waraxe, Bloomspire: Blooming Splendor, Bloomspire: Slumbering Elegance, Bloomspire: Twisted Toxins, Boreal Rod, Brine-Infused Rod, Celestial Rod, Champions Rod, Coral Rod, Cryolash, Daybreaker Rod, Dreambreaker …
-- **mutations** · edited 2: Amber, Holly
-- **events** · edited 95: Absolute Darkness, Albine Orca Migration, Ancestral Pliosaur Hunt, Ancient Goldwraith Hunt, Animal Hunt, Apex Shark Hunt, Atomic Nuke, Avalanche, Awakened Omnithal Hunt, Baby Bloop Fish Hunt, Beluga Hunt, Blizzard, Bloop Fish Hunt, Blue Moon, Blue Whale Migration …
-- **quest NPCs** · edited 1: Pilgrim
-- **locations** · edited 6: Atlantis, Mariana's Veil, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
-- **items** · edited 1: Titanium Shaft
-- **other NPCs** · edited 1: Frankenstein
-- **harpoons** · edited 2: Frost Biter, Great Dream Waker
-- **spears** · edited 4: Coral Spear, Poseidon's Spear, Royal Spear, Withered Spear
-- **accessories** · added 1: Oven Mitts
-- **skins** · added 11: Bronze Crew Mast, Crew Mast, Devstring, Emo Gurt, Girlypop Gurt, Golden Crew Mast, Golden Mythical Rod, Great Ascended Immortal Venerable Sage of Heaven's Equal Wiki Staff, Gurt, Sacred Embrace, Stinky Gurt · edited 2: Gravied Up Gus, Silver Crew Mast
-- **companions** · edited 1: Gus the Gobbler
+- **locations** · edited 6: Animal Hunt, Mariana's Veil, Northern Expedition, The Deep, Tidefall, Wrath of Olympus
 
 ## Warnings
 
