@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "data_version": 202612071,
-  "generated_at": "2026-12-07T02:21:05Z",
+  "data_version": 202612091,
+  "generated_at": "2026-12-09T07:45:32Z",
   "data_file": "data.json.gz",
-  "data_sha256": "8ecb398912e455ddb4109e45f439611f1e73eb080dfd8334c81be263b8aa29fc",
-  "data_bytes": 637728,
+  "data_sha256": "e0efef7cbcb5eb6e59e32ea8f282f6b0b41b53d7c801fb1024a3eba8e6a932e9",
+  "data_bytes": 627231,
   "counts": {
     "fish": 1761,
     "bestiary_fish": 993,
     "rods": 280,
-    "npcs_with_quests": 397
+    "npcs_with_quests": 398
   },
   "app": {
     "latest_version": "1.0.1",
